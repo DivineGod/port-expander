@@ -31,6 +31,7 @@
 //! implementation as inspiration.  Contributions welcome!
 //!
 //! - [`MAX7321`](Max7321)
+//! - [`PCA9535`](Pca9535)
 //! - [`PCA9536`](Pca9536)
 //! - [`PCA9538`](Pca9538)
 //! - [`PCA9555`](Pca9555)
@@ -85,6 +86,7 @@ pub(crate) use common::PortDriverTotemPole;
 
 pub use dev::max7321::Max7321;
 pub use dev::mcp23x17::Mcp23x17;
+pub use dev::pca9535::Pca9535;
 pub use dev::pca9536::Pca9536;
 pub use dev::pca9538::Pca9538;
 pub use dev::pca9555::Pca9555;
